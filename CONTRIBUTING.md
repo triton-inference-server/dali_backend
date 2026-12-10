@@ -6,7 +6,8 @@ to report a bug or discuss a substantial change before starting work.
 
 Submit changes as a pull request. Describe what changed and how you verified
 it. For code changes, run the relevant tests and the repository's pre-commit
-checks (`pre-commit run --all-files`).
+checks (`pre-commit run --from-ref origin/main --to-ref HEAD`). See
+[Development checks](docs/development.md) for setup and check instructions.
 
 ## Contributor License Agreement
 
